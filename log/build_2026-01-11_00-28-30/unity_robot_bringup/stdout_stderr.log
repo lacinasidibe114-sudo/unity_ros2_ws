@@ -1,0 +1,28 @@
+running develop
+running egg_info
+creating unity_robot_bringup.egg-info
+writing unity_robot_bringup.egg-info/PKG-INFO
+writing dependency_links to unity_robot_bringup.egg-info/dependency_links.txt
+writing entry points to unity_robot_bringup.egg-info/entry_points.txt
+writing requirements to unity_robot_bringup.egg-info/requires.txt
+writing top-level names to unity_robot_bringup.egg-info/top_level.txt
+writing manifest file 'unity_robot_bringup.egg-info/SOURCES.txt'
+reading manifest file 'unity_robot_bringup.egg-info/SOURCES.txt'
+writing manifest file 'unity_robot_bringup.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/lacina/unity_ros2_ws/install/unity_robot_bringup/lib/python3.10/site-packages/unity-robot-bringup.egg-link (link to .)
+Installing unity_robot_node script to /home/lacina/unity_ros2_ws/install/unity_robot_bringup/lib/unity_robot_bringup
+
+Installed /home/lacina/unity_ros2_ws/build/unity_robot_bringup
+running symlink_data
+creating /home/lacina/unity_ros2_ws/install/unity_robot_bringup/share/ament_index
+creating /home/lacina/unity_ros2_ws/install/unity_robot_bringup/share/ament_index/resource_index
+creating /home/lacina/unity_ros2_ws/install/unity_robot_bringup/share/ament_index/resource_index/packages
+symbolically linking /home/lacina/unity_ros2_ws/build/unity_robot_bringup/resource/unity_robot_bringup -> /home/lacina/unity_ros2_ws/install/unity_robot_bringup/share/ament_index/resource_index/packages
+symbolically linking /home/lacina/unity_ros2_ws/build/unity_robot_bringup/package.xml -> /home/lacina/unity_ros2_ws/install/unity_robot_bringup/share/unity_robot_bringup
+creating /home/lacina/unity_ros2_ws/install/unity_robot_bringup/share/unity_robot_bringup/launch
+symbolically linking /home/lacina/unity_ros2_ws/build/unity_robot_bringup/launch/unity_robot.launch.py -> /home/lacina/unity_ros2_ws/install/unity_robot_bringup/share/unity_robot_bringup/launch
+creating /home/lacina/unity_ros2_ws/install/unity_robot_bringup/share/unity_robot_bringup/config
+creating /home/lacina/unity_ros2_ws/install/unity_robot_bringup/share/unity_robot_bringup/rviz
+symbolically linking /home/lacina/unity_ros2_ws/build/unity_robot_bringup/rviz/unity_robot.rviz -> /home/lacina/unity_ros2_ws/install/unity_robot_bringup/share/unity_robot_bringup/rviz
+symbolically linking /home/lacina/unity_ros2_ws/build/unity_robot_bringup/rviz/nav2_view.rviz -> /home/lacina/unity_ros2_ws/install/unity_robot_bringup/share/unity_robot_bringup/rviz

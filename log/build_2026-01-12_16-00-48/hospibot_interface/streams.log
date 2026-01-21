@@ -1,0 +1,22 @@
+[0.446s] Invoking command in '/home/lacina/unity_ros2_ws/src/hospibot_interface': PYTHONPATH=/home/lacina/unity_ros2_ws/build/hospibot_interface/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lacina/unity_ros2_ws/install/hospibot_interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/hospibot_interface build --build-base /home/lacina/unity_ros2_ws/build/hospibot_interface/build install --record /home/lacina/unity_ros2_ws/build/hospibot_interface/install.log --single-version-externally-managed install_data
+[0.617s] running egg_info
+[0.617s] writing ../../build/hospibot_interface/hospibot_interface.egg-info/PKG-INFO
+[0.617s] writing dependency_links to ../../build/hospibot_interface/hospibot_interface.egg-info/dependency_links.txt
+[0.617s] writing entry points to ../../build/hospibot_interface/hospibot_interface.egg-info/entry_points.txt
+[0.617s] writing requirements to ../../build/hospibot_interface/hospibot_interface.egg-info/requires.txt
+[0.617s] writing top-level names to ../../build/hospibot_interface/hospibot_interface.egg-info/top_level.txt
+[0.618s] package init file 'hospibot_interface/__init__.py' not found (or not a regular file)
+[0.618s] reading manifest file '../../build/hospibot_interface/hospibot_interface.egg-info/SOURCES.txt'
+[0.619s] writing manifest file '../../build/hospibot_interface/hospibot_interface.egg-info/SOURCES.txt'
+[0.619s] running build
+[0.619s] running build_py
+[0.620s] running install
+[0.620s] running install_lib
+[0.622s] running install_data
+[0.622s] running install_egg_info
+[0.623s] removing '/home/lacina/unity_ros2_ws/install/hospibot_interface/lib/python3.10/site-packages/hospibot_interface-1.0.0-py3.10.egg-info' (and everything under it)
+[0.623s] Copying ../../build/hospibot_interface/hospibot_interface.egg-info to /home/lacina/unity_ros2_ws/install/hospibot_interface/lib/python3.10/site-packages/hospibot_interface-1.0.0-py3.10.egg-info
+[0.623s] running install_scripts
+[0.639s] Installing web_interface script to /home/lacina/unity_ros2_ws/install/hospibot_interface/lib/hospibot_interface
+[0.640s] writing list of installed files to '/home/lacina/unity_ros2_ws/build/hospibot_interface/install.log'
+[0.655s] Invoked command in '/home/lacina/unity_ros2_ws/src/hospibot_interface' returned '0': PYTHONPATH=/home/lacina/unity_ros2_ws/build/hospibot_interface/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lacina/unity_ros2_ws/install/hospibot_interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/hospibot_interface build --build-base /home/lacina/unity_ros2_ws/build/hospibot_interface/build install --record /home/lacina/unity_ros2_ws/build/hospibot_interface/install.log --single-version-externally-managed install_data

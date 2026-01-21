@@ -1,0 +1,24 @@
+running develop
+running egg_info
+creating unity_robot_teleop.egg-info
+writing unity_robot_teleop.egg-info/PKG-INFO
+writing dependency_links to unity_robot_teleop.egg-info/dependency_links.txt
+writing requirements to unity_robot_teleop.egg-info/requires.txt
+writing top-level names to unity_robot_teleop.egg-info/top_level.txt
+writing manifest file 'unity_robot_teleop.egg-info/SOURCES.txt'
+reading manifest file 'unity_robot_teleop.egg-info/SOURCES.txt'
+writing manifest file 'unity_robot_teleop.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/lacina/unity_ros2_ws/install/unity_robot_teleop/lib/python3.10/site-packages/unity-robot-teleop.egg-link (link to .)
+
+Installed /home/lacina/unity_ros2_ws/build/unity_robot_teleop
+running symlink_data
+creating /home/lacina/unity_ros2_ws/install/unity_robot_teleop/share/ament_index
+creating /home/lacina/unity_ros2_ws/install/unity_robot_teleop/share/ament_index/resource_index
+creating /home/lacina/unity_ros2_ws/install/unity_robot_teleop/share/ament_index/resource_index/packages
+symbolically linking /home/lacina/unity_ros2_ws/build/unity_robot_teleop/resource/unity_robot_teleop -> /home/lacina/unity_ros2_ws/install/unity_robot_teleop/share/ament_index/resource_index/packages
+symbolically linking /home/lacina/unity_ros2_ws/build/unity_robot_teleop/package.xml -> /home/lacina/unity_ros2_ws/install/unity_robot_teleop/share/unity_robot_teleop
+creating /home/lacina/unity_ros2_ws/install/unity_robot_teleop/share/unity_robot_teleop/launch
+symbolically linking /home/lacina/unity_ros2_ws/build/unity_robot_teleop/launch/teleop_keyboard.launch.py -> /home/lacina/unity_ros2_ws/install/unity_robot_teleop/share/unity_robot_teleop/launch
+creating /home/lacina/unity_ros2_ws/install/unity_robot_teleop/share/unity_robot_teleop/config
+symbolically linking /home/lacina/unity_ros2_ws/build/unity_robot_teleop/config/teleop_params.yaml -> /home/lacina/unity_ros2_ws/install/unity_robot_teleop/share/unity_robot_teleop/config

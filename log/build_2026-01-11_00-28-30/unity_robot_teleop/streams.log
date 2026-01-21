@@ -1,0 +1,26 @@
+[0.526s] Invoking command in '/home/lacina/unity_ros2_ws/build/unity_robot_teleop': PYTHONPATH=/home/lacina/unity_ros2_ws/build/unity_robot_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lacina/unity_ros2_ws/install/unity_robot_teleop/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lacina/unity_ros2_ws/build/unity_robot_teleop/build --no-deps symlink_data
+[0.732s] running develop
+[0.872s] running egg_info
+[0.872s] creating unity_robot_teleop.egg-info
+[0.872s] writing unity_robot_teleop.egg-info/PKG-INFO
+[0.873s] writing dependency_links to unity_robot_teleop.egg-info/dependency_links.txt
+[0.873s] writing requirements to unity_robot_teleop.egg-info/requires.txt
+[0.873s] writing top-level names to unity_robot_teleop.egg-info/top_level.txt
+[0.873s] writing manifest file 'unity_robot_teleop.egg-info/SOURCES.txt'
+[0.875s] reading manifest file 'unity_robot_teleop.egg-info/SOURCES.txt'
+[0.875s] writing manifest file 'unity_robot_teleop.egg-info/SOURCES.txt'
+[0.876s] running build_ext
+[0.876s] Creating /home/lacina/unity_ros2_ws/install/unity_robot_teleop/lib/python3.10/site-packages/unity-robot-teleop.egg-link (link to .)
+[0.877s] 
+[0.877s] Installed /home/lacina/unity_ros2_ws/build/unity_robot_teleop
+[0.877s] running symlink_data
+[0.877s] creating /home/lacina/unity_ros2_ws/install/unity_robot_teleop/share/ament_index
+[0.877s] creating /home/lacina/unity_ros2_ws/install/unity_robot_teleop/share/ament_index/resource_index
+[0.877s] creating /home/lacina/unity_ros2_ws/install/unity_robot_teleop/share/ament_index/resource_index/packages
+[0.877s] symbolically linking /home/lacina/unity_ros2_ws/build/unity_robot_teleop/resource/unity_robot_teleop -> /home/lacina/unity_ros2_ws/install/unity_robot_teleop/share/ament_index/resource_index/packages
+[0.877s] symbolically linking /home/lacina/unity_ros2_ws/build/unity_robot_teleop/package.xml -> /home/lacina/unity_ros2_ws/install/unity_robot_teleop/share/unity_robot_teleop
+[0.878s] creating /home/lacina/unity_ros2_ws/install/unity_robot_teleop/share/unity_robot_teleop/launch
+[0.878s] symbolically linking /home/lacina/unity_ros2_ws/build/unity_robot_teleop/launch/teleop_keyboard.launch.py -> /home/lacina/unity_ros2_ws/install/unity_robot_teleop/share/unity_robot_teleop/launch
+[0.879s] creating /home/lacina/unity_ros2_ws/install/unity_robot_teleop/share/unity_robot_teleop/config
+[0.879s] symbolically linking /home/lacina/unity_ros2_ws/build/unity_robot_teleop/config/teleop_params.yaml -> /home/lacina/unity_ros2_ws/install/unity_robot_teleop/share/unity_robot_teleop/config
+[0.897s] Invoked command in '/home/lacina/unity_ros2_ws/build/unity_robot_teleop' returned '0': PYTHONPATH=/home/lacina/unity_ros2_ws/build/unity_robot_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lacina/unity_ros2_ws/install/unity_robot_teleop/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lacina/unity_ros2_ws/build/unity_robot_teleop/build --no-deps symlink_data

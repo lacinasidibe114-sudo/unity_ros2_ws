@@ -1,0 +1,9 @@
+source;share/unity_robot_slam/hook/pythonpath.ps1
+source;share/unity_robot_slam/hook/pythonpath.dsv
+source;share/unity_robot_slam/hook/pythonpath.sh
+source;share/unity_robot_slam/hook/ament_prefix_path.ps1
+source;share/unity_robot_slam/hook/ament_prefix_path.dsv
+source;share/unity_robot_slam/hook/ament_prefix_path.sh
+source;../../build/unity_robot_slam/share/unity_robot_slam/hook/pythonpath_develop.ps1
+source;../../build/unity_robot_slam/share/unity_robot_slam/hook/pythonpath_develop.dsv
+source;../../build/unity_robot_slam/share/unity_robot_slam/hook/pythonpath_develop.sh

@@ -1,0 +1,165 @@
+═══════════════════════════════════════════════════════════════
+  GUIDE D'UTILISATION - Unity ROS2 Workspace
+═══════════════════════════════════════════════════════════════
+
+WORKSPACE CRÉÉ: ~/unity_ros2_ws
+
+═══════════════════════════════════════════════════════════════
+1. SOURCER LE WORKSPACE
+═══════════════════════════════════════════════════════════════
+
+Dans chaque nouveau terminal :
+  source ~/unity_ros2_ws/install/setup.bash
+
+Pour rendre permanent (ajouter à ~/.bashrc) :
+  echo "source ~/unity_ros2_ws/install/setup.bash" >> ~/.bashrc
+  source ~/.bashrc
+
+═══════════════════════════════════════════════════════════════
+2. ÉTAPE 1 : VISUALISATION (RViz2 + Téléopération)
+═══════════════════════════════════════════════════════════════
+
+Terminal 1: Unity → Play ▶
+
+Terminal 2: RViz2
+  source ~/unity_ros2_ws/install/setup.bash
+  ros2 launch unity_robot_bringup unity_robot.launch.py
+
+Terminal 3: Téléopération
+  source ~/unity_ros2_ws/install/setup.bash
+  ros2 launch unity_robot_teleop teleop_keyboard.launch.py
+
+Contrôles clavier:
+  i : Avancer
+  , : Reculer
+  j : Tourner gauche
+  l : Tourner droite
+  k : Stop
+
+═══════════════════════════════════════════════════════════════
+3. ÉTAPE 2 : CRÉER UNE CARTE (SLAM)
+═══════════════════════════════════════════════════════════════
+
+Terminal 1: Unity → Play ▶
+
+Terminal 2: RViz2
+  source ~/unity_ros2_ws/install/setup.bash
+  ros2 launch unity_robot_bringup unity_robot.launch.py
+
+Terminal 3: SLAM
+  source ~/unity_ros2_ws/install/setup.bash
+  ros2 launch unity_robot_slam online_async.launch.py
+
+Terminal 4: Téléopération
+  source ~/unity_ros2_ws/install/setup.bash
+  ros2 launch unity_robot_teleop teleop_keyboard.launch.py
+
+Dans RViz2:
+  1. Fixed Frame → map
+  2. Add → Map → Topic /map
+  3. Pilotez le robot pour explorer l'environnement
+
+Sauvegarder la carte:
+  source ~/unity_ros2_ws/install/setup.bash
+  ros2 run nav2_map_server map_saver_cli \
+    -f ~/unity_ros2_ws/src/unity_robot_slam/maps/my_map
+
+Résultat: my_map.yaml + my_map.pgm créés
+
+═══════════════════════════════════════════════════════════════
+4. ÉTAPE 3 : NAVIGATION AUTONOME (Nav2)
+═══════════════════════════════════════════════════════════════
+
+⚠ IMPORTANT : Vous devez avoir une carte créée avant !
+
+Terminal 1: Unity → Play ▶
+
+Terminal 2: Navigation + RViz2
+  source ~/unity_ros2_ws/install/setup.bash
+  ros2 launch unity_robot_navigation navigation.launch.py \
+    map:=$HOME/unity_ros2_ws/src/unity_robot_slam/maps/my_map.yaml
+
+Dans RViz2:
+  1. Clic "2D Pose Estimate" → Placer le robot sur la carte
+  2. Clic "2D Goal Pose" → Définir la destination
+  3. Le robot navigue automatiquement !
+
+═══════════════════════════════════════════════════════════════
+5. STRUCTURE DES FICHIERS
+═══════════════════════════════════════════════════════════════
+
+~/unity_ros2_ws/
+├── src/
+│   ├── unity_robot_bringup/      # Launch principal + RViz
+│   ├── unity_robot_teleop/       # Téléopération
+│   ├── unity_robot_slam/         # Cartographie
+│   │   └── maps/                 # 🗺️ VOS CARTES ICI
+│   └── unity_robot_navigation/   # Navigation Nav2
+│       └── maps/                 # Cartes pour navigation
+├── build/
+├── install/
+└── log/
+
+═══════════════════════════════════════════════════════════════
+6. VÉRIFICATIONS
+═══════════════════════════════════════════════════════════════
+
+Lister les packages:
+  ros2 pkg list | grep unity_robot
+
+Résultat attendu:
+  unity_robot_bringup
+  unity_robot_navigation
+  unity_robot_slam
+  unity_robot_teleop
+
+Topics actifs (avec Unity en Play):
+  ros2 topic list
+
+Résultat attendu:
+  /scan
+  /odom
+  /tf
+  /cmd_vel
+
+═══════════════════════════════════════════════════════════════
+7. DÉPANNAGE
+═══════════════════════════════════════════════════════════════
+
+"Package not found":
+  → source ~/unity_ros2_ws/install/setup.bash
+
+"No executable found":
+  → cd ~/unity_ros2_ws
+  → colcon build --symlink-install
+  → source install/setup.bash
+
+RViz2 ne trouve pas la config:
+  → Vérifier: ls ~/unity_ros2_ws/src/unity_robot_bringup/rviz/
+
+Navigation crash "yaml_filename not initialized":
+  → Vous devez spécifier une carte:
+  → ros2 launch unity_robot_navigation navigation.launch.py \
+      map:=/chemin/complet/vers/carte.yaml
+
+═══════════════════════════════════════════════════════════════
+8. RÉSUMÉ RAPIDE
+═══════════════════════════════════════════════════════════════
+
+ORDRE DES OPÉRATIONS:
+
+1. ✅ Visualisation RViz2 (15 min)
+   → ros2 launch unity_robot_bringup unity_robot.launch.py
+
+2. ✅ Créer une carte SLAM (1h)
+   → ros2 launch unity_robot_slam online_async.launch.py
+   → Explorer avec téléop
+   → Sauvegarder: ros2 run nav2_map_server map_saver_cli -f ...
+
+3. ✅ Navigation autonome Nav2 (∞)
+   → ros2 launch unity_robot_navigation navigation.launch.py map:=...
+   → 2D Pose Estimate + 2D Goal Pose
+
+═══════════════════════════════════════════════════════════════
+FÉLICITATIONS ! Votre workspace est prêt ! 🚀
+═══════════════════════════════════════════════════════════════
