@@ -1,3 +1,0 @@
-[console_scripts]
-web_interface = hospibot_interface.hospibot_web:main
-

@@ -1,1 +1,0 @@
-/home/lacina/unity_ros2_ws/build/unity_robot_navigation/launch/navigation.launch.py

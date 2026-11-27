@@ -1,3 +1,0 @@
-[console_scripts]
-unity_robot_node = unity_robot_bringup.unity_robot_node:main
-
