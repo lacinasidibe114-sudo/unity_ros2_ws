@@ -1,4 +1,18 @@
-# 🏥 HOSPIBOT + UNITY - PROJET D'INTÉGRATION ROS2
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:070A10,55:0B2A33,100:0FB5A0&text=HospiBot%20x%20Unity&fontColor=E8F3F1&fontSize=46&fontAlignY=36&desc=Simulation%20Unity%20%C2%B7%20ROS%202%20%C2%B7%20Interface%20web&descAlignY=57&descSize=17&animation=fadeIn" alt="HospiBot x Unity : Simulation Unity · ROS 2 · Interface web" width="100%" />
+
+<p>
+  <img src="https://img.shields.io/badge/ROS%202-Humble-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2 Humble" />
+  <img src="https://img.shields.io/badge/Unity-simulation-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity simulation" />
+  <img src="https://img.shields.io/badge/Flask-API%20REST-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask API REST" />
+  <img src="https://img.shields.io/badge/Nav2-navigation-0B7285?style=flat-square" alt="Nav2 navigation" />
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+" />
+</p>
+
+<p><b><a href="https://lacinasidibe114-sudo.github.io/lacina-portfolio/">Portfolio</a> · <a href="https://github.com/lacinasidibe114-sudo">Tous mes projets</a></b></p>
+
+</div>
 
 ## 🎯 Vue d'Ensemble
 
@@ -443,3 +457,13 @@ Pour toute question :
 **Bon développement ! 🤖🏥**
 
 *Projet HospiBot + Unity - Janvier 2026*
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0FB5A0,45:0B2A33,100:070A10" width="100%" alt="" />
+
+<sub><b>Lacina Sidibé</b> · Élève-ingénieur Robotique &amp; IA · <a href="https://lacinasidibe114-sudo.github.io/lacina-portfolio/">Portfolio</a> · en recherche de PFE 2027</sub>
+
+</div>
